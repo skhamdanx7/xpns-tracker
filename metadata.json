@@ -1,0 +1,6 @@
+{
+  "name": "XpnsTrack",
+  "description": "Personal Expense Tracker Web App",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
